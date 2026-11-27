@@ -17,11 +17,10 @@ I work across backend, full-stack and infrastructure. Mostly TypeScript and Rust
 
 ### What I'm building
 
-- [FrameRoll](https://frameroll.app): turns screen recordings into product videos and makes App Store screenshots and launch images. Mac.
-- [Crisp](https://crisp.galvn.com): a native Mac player for your Apple Music subscription.
-- [Mova](https://mova.galvn.com): a native Mac app for streaming with Stremio-compatible add-ons.
 - [Fidelect](https://fidelect.com): loyalty, bookings and orders for local businesses like salons, restaurants and gyms.
 - [Kinlovi](https://kinlovi.com): shared family care for medications, appointments and health readings. Web now, mobile apps coming soon.
+- [FrameRoll](https://frameroll.app): turns screen recordings into product videos and makes App Store screenshots and launch images. Mac.
+- [Crisp](https://crisp.galvn.com): a native Mac player for your Apple Music subscription.
 
 ### Open source
 
