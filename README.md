@@ -1,24 +1,33 @@
 <p align="center">
   <samp>
     <a href="https://chaqchase.com">site</a> .
-    <a href="https://linkedin.com/in/chaqchase">linkedin</a> .
+    <a href="https://galvn.com">galvn</a> .
+    <a href="https://www.linkedin.com/in/chaqchase/">linkedin</a> .
     <a href="https://x.com/chaqchase">x</a> .
-    <a href="mailto:hi@chaqchase.com">email</a>
+    <a href="https://cal.com/chaqchase">book a call</a> .
+    <a href="mailto:achaq@galvn.com">email</a>
   </samp>
 </p>
 
 Hi, I'm Mohamed 👋
 
-I build software that runs in production. Systems people depend on.
+I'm a senior software engineer based in Morocco. I run [Galvn Labs](https://galvn.com), a small software studio. We build web platforms, apps and AI tools for other teams, and we ship our own products.
 
-I'm the founder of [Fidelect](https://fidelect.com) and [Galvn](https://galvn.com). I also work on [Cronacl](https://cronacl.com), an open-source effort focused on AI developer tools.
+I work across backend, full-stack and infrastructure. Mostly TypeScript and Rust. I care about software that stays fast and easy to reason about as it grows.
 
-[Fidelect](https://fidelect.com) is a system for running customer relationships end to end. Customers, loyalty, rewards, campaigns, messaging, and analytics all live in one place. It replaces the usual stack of disconnected tools with something that actually holds together in day-to-day use.
+### What I'm building
 
-[Galvn](https://galvn.com) is where I design and ship software for companies. Sometimes that includes AI, sometimes it doesn’t. The focus is simple. Build things that save time, reduce friction, and keep working under real usage.
+- [FrameRoll](https://frameroll.app): turns screen recordings into product videos and makes App Store screenshots and launch images. Mac.
+- [Crisp](https://crisp.galvn.com): a native Mac player for your Apple Music subscription.
+- [Mova](https://mova.galvn.com): a native Mac app for streaming with Stremio-compatible add-ons.
+- [Fidelect](https://fidelect.com): loyalty, bookings and orders for local businesses like salons, restaurants and gyms.
+- [Kinlovi](https://kinlovi.com): shared family care for medications, appointments and health readings. Web now, mobile apps coming soon.
 
-[Cronacl](https://cronacl.com) is where I build open-source AI tooling. The current focus is Sentinel, a local-first desktop workspace for working with AI inside real codebases. Files, terminals, diffs, and workflows live together so context doesn’t get lost.
+### Open source
 
-I work across backend systems, full-stack applications, and infrastructure. Mostly TypeScript and Rust. I care about performance, clarity, and systems that are easy to reason about once they grow.
+- [lla](https://github.com/chaqchase/lla): a fast, extensible `ls` replacement written in Rust.
+- [Cronbake](https://github.com/chaqchase/cronbake): in-process cron for Bun and Node.
+- [React Video Kit](https://github.com/chaqchase/react-video): a composable React video player.
+- [Sentinel](https://github.com/Cronacl/Sentinel): a desktop workspace for running coding agents side by side. Archived.
 
-I created [lla](https://github.com/chaqchase/lla), an open source `ls` replacement written in Rust. Fast, extensible, and built for everyday use.
+More on my [GitHub](https://github.com/chaqchase) and [site](https://chaqchase.com).
